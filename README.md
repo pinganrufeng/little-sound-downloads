@@ -2,9 +2,11 @@
 
 [中文说明在下面](#中文)
 
-Little Sound takes a finished song apart. Give it an audio file and it gives you back the vocals, the
-drums, the bass and the instrumental as separate tracks. You can mute the singer and play along, study
-one instrument, or use the parts in your own music.
+Little Sound is a place to work with songs. You can open one up, hear what each instrument is doing,
+rearrange it, sample it, learn its notes and chords, and play it live with a whole set of others.
+
+It started as a splitter, and that is still the first step: it turns one audio file into separate
+vocals, drums, bass and instrumental. Everything else builds on that.
 
 It runs on your own computer. Your music is never uploaded and you don't need an account.
 
@@ -23,8 +25,11 @@ You can ignore the other files on that page. The app uses them when you update i
 ## What it does
 
 - Splits a song into vocals, drums, bass and instrumental, and goes further if you want: kick, snare, hats and toms, lead and backing vocals, guitar and piano
-- Changes the tempo or the key without spoiling the other
+- Changes the tempo without the key, or the key without the tempo
+- Lets you name the sections of a song, put them in a new order, and draw the volume of each part
 - Shows the notes an instrument plays and the chords of the song
+- Finds drum hits and loops you can save as a sample kit
+- Plays your mix next to a song you admire, at the same loudness
 - Saves the parts as WAV, MP3 and other formats, or lets you drag them into your music software
 - Plays a whole set of songs live, with loops, a count-in and foot pedal control
 
@@ -37,7 +42,9 @@ pause it and continue later. No splitter is perfect, so you may still hear a lit
 
 # 中文
 
-小音能把一首做好的歌拆开。给它一个音频文件，它会还给你人声、鼓、贝斯和伴奏，每样都是单独的一条。你可以关掉人声自己唱，单独研究某件乐器，或者把它们用在自己的音乐里。
+小音是一个和歌曲打交道的地方。你可以把一首歌打开，听清每件乐器在做什么，重新编排，做采样，看音符和和弦，再和其他歌一起拿到现场去演。
+
+它最早只是一个分离工具，现在分离仍然是第一步：把一个音频文件变成单独的人声、鼓、贝斯和伴奏，其他功能都建立在这上面。
 
 它就在你自己的电脑上运行。音乐不会上传，也不用注册账号。
 
@@ -55,7 +62,10 @@ pause it and continue later. No splitter is perfect, so you may still hear a lit
 
 - 把歌拆成人声、鼓、贝斯和伴奏，还能继续拆出底鼓、军鼓、镲片和嗵鼓，主唱与和声，吉他和钢琴
 - 变速不变调，变调不变速
+- 给段落起名字，重新排顺序，画出每条分轨的音量变化
 - 显示乐器弹的音和歌曲的和弦
+- 找出鼓点和循环，存成音色包
+- 在同样的响度下，把自己的混音和喜欢的歌对比
 - 存成 WAV、MP3 等格式，或者直接拖进你的音乐软件
 - 现场演出一整套歌，有循环、预备拍，还能用脚踏板控制
 
