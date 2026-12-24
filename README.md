@@ -1,15 +1,66 @@
 # 小音 Little Sound
 
-An offline AI stem separator for music producers, by **Pinganrufeng Studios**.
-Pinganrufeng Studios 出品的离线 AI 分轨软件。
+[中文说明在下面](#中文)
 
-**Windows:** open [the newest release](../../releases/latest), download the file that ends in `_setup.exe` and run it.
-**Windows 用户：** 打开[最新版本](../../releases/latest)，下载以 `_setup.exe` 结尾的文件并运行。
+Little Sound takes a finished song apart. Give it an audio file and it gives you back the vocals, the
+drums, the bass and the instrumental as separate tracks. You can mute the singer and play along, study
+one instrument, or use the parts in your own music.
 
-The app is not signed yet, so Windows may show a blue "Windows protected your PC" box: More info → Run anyway.
-软件还没有数字签名，Windows 可能会弹出蓝色提示：点“更多信息” → “仍要运行”。
+It runs on your own computer. Your music is never uploaded and you don't need an account.
 
-The `_update.exe` file is only for the app's own updates (Settings → Updates).
-`_update.exe` 只供软件内的更新使用（设置 → 更新）。
+### [⬇ Download for Windows](../../releases/latest)
 
-Models and tools inside: Meta Demucs, KUIELab MDX-Net, Kim Vocal 2 and KARA 2 (Ultimate Vocal Remover), DrumSep, Spotify Basic Pitch, FFmpeg (LGPL).
+![A song with its drums split into kick, snare, hats and toms](pictures/song.jpg)
+
+## Install
+
+1. Open the [newest version](../../releases/latest) and download the file ending in `_setup.exe`.
+2. Run it. You need about 2 GB free on C:.
+3. If Windows shows a blue "Windows protected your PC" box, click **More info**, then **Run anyway**. This happens because the app isn't signed yet.
+
+You can ignore the other files on that page. The app uses them when you update it from **Settings → Updates**.
+
+## What it does
+
+- Splits a song into vocals, drums, bass and instrumental, and goes further if you want: kick, snare, hats and toms, lead and backing vocals, guitar and piano
+- Changes the tempo or the key without spoiling the other
+- Shows the notes an instrument plays and the chords of the song
+- Saves the parts as WAV, MP3 and other formats, or lets you drag them into your music software
+- Plays a whole set of songs live, with loops, a count-in and foot pedal control
+
+![Project mode, for playing a set of songs live](pictures/project-mode.jpg)
+
+Splitting is heavy work. On a laptop without a graphics card one song can take a long time, but you can
+pause it and continue later. No splitter is perfect, so you may still hear a little of one instrument in another.
+
+---
+
+# 中文
+
+小音能把一首做好的歌拆开。给它一个音频文件，它会还给你人声、鼓、贝斯和伴奏，每样都是单独的一条。你可以关掉人声自己唱，单独研究某件乐器，或者把它们用在自己的音乐里。
+
+它就在你自己的电脑上运行。音乐不会上传，也不用注册账号。
+
+### [⬇ 下载 Windows 版](../../releases/latest)
+
+## 安装
+
+1. 打开[最新版本](../../releases/latest)，下载以 `_setup.exe` 结尾的文件。
+2. 运行它。C 盘大约要留出 2 GB。
+3. 如果 Windows 弹出蓝色提示，点**更多信息**，再点**仍要运行**。这是因为软件还没有数字签名。
+
+页面上的其他文件不用管，那是你在**设置 → 更新**里更新时软件自己用的。
+
+## 它能做什么
+
+- 把歌拆成人声、鼓、贝斯和伴奏，还能继续拆出底鼓、军鼓、镲片和嗵鼓，主唱与和声，吉他和钢琴
+- 变速不变调，变调不变速
+- 显示乐器弹的音和歌曲的和弦
+- 存成 WAV、MP3 等格式，或者直接拖进你的音乐软件
+- 现场演出一整套歌，有循环、预备拍，还能用脚踏板控制
+
+分离很吃电脑性能。没有独立显卡的笔记本，一首歌可能要等很久，不过可以先暂停，以后再继续。没有完美的分离，一件乐器里可能还会听到一点别的乐器。
+
+---
+
+Made by **Pinganrufeng Studios**. Little Sound is built with the work of others: Meta Demucs, KUIELab MDX-Net, Kim Vocal 2 and KARA 2 (Ultimate Vocal Remover), DrumSep, Spotify Basic Pitch and FFmpeg (LGPL).
