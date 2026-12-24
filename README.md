@@ -2,17 +2,21 @@
 
 [中文说明在下面](#中文)
 
-Little Sound is a place to work with songs. You can open one up, hear what each instrument is doing,
-rearrange it, sample it, learn its notes and chords, and play it live with a whole set of others.
+Little Sound is for playing songs live when you don't have the whole band. Put your songs in a set, mute
+the part you play or sing yourself, and let the rest of the song play with you.
 
-It started as a splitter, and that is still the first step: it turns one audio file into separate
-vocals, drums, bass and instrumental. Everything else builds on that.
+The idea came from a real problem with playing live. Every song needs its own tempo and key, a singer may want
+one more chorus, and your hands are busy playing. So each song keeps its own settings, a loop can go on
+until you say so, and the next song is lined up while the current one is still playing.
+
+To get there, the app first takes each song apart into vocals, drums, bass and more. That makes it just
+as useful at home, for learning a song, rearranging it or sampling it.
 
 It runs on your own computer. Your music is never uploaded and you don't need an account.
 
 ### [⬇ Download for Windows](../../releases/latest)
 
-![A song with its drums split into kick, snare, hats and toms](pictures/song.jpg)
+![The stage view: the song playing now, its chords, and the set on the right](pictures/live.jpg)
 
 ## Install
 
@@ -24,6 +28,9 @@ You can ignore the other files on that page. The app uses them when you update i
 
 ## What it does
 
+- Plays a whole set of up to 50 songs live, each with its own tempo, key, loops and mix
+- Repeats a part until you are ready, counts you in, and answers to the keyboard, a foot pedal or a MIDI keyboard
+- Shows the chords in large letters, and can send the click only to the band's earphones
 - Splits a song into vocals, drums, bass and instrumental, and goes further if you want: kick, snare, hats and toms, lead and backing vocals, guitar and piano
 - Changes the tempo without the key, or the key without the tempo
 - Lets you name the sections of a song, put them in a new order, and draw the volume of each part
@@ -31,20 +38,24 @@ You can ignore the other files on that page. The app uses them when you update i
 - Finds drum hits and loops you can save as a sample kit
 - Plays your mix next to a song you admire, at the same loudness
 - Saves the parts as WAV, MP3 and other formats, or lets you drag them into your music software
-- Plays a whole set of songs live, with loops, a count-in and foot pedal control
 
-![Project mode, for playing a set of songs live](pictures/project-mode.jpg)
+![A song with its drums split into kick, snare, hats and toms](pictures/song.jpg)
 
 Splitting is heavy work. On a laptop without a graphics card one song can take a long time, but you can
 pause it and continue later. No splitter is perfect, so you may still hear a little of one instrument in another.
+
+Pedals and earphone outputs have been tested with simulated devices, not with real gear yet, so rehearse with
+your own setup before a show.
 
 ---
 
 # 中文
 
-小音是一个和歌曲打交道的地方。你可以把一首歌打开，听清每件乐器在做什么，重新编排，做采样，看音符和和弦，再和其他歌一起拿到现场去演。
+小音是为现场演出做的。没有完整的乐队，也能把一整套歌演下来：把歌排进演出单，关掉你自己要弹或要唱的那一部分，其余的由它陪你演。
 
-它最早只是一个分离工具，现在分离仍然是第一步：把一个音频文件变成单独的人声、鼓、贝斯和伴奏，其他功能都建立在这上面。
+这个想法来自现场演出时的真实问题。每首歌的速度和调都不一样，歌手可能想再来一遍副歌，而你的双手正忙着弹琴。所以在小音里，每首歌都有自己的设置，循环可以一直重复到你说停，下一首歌也能在当前这首还没结束时就准备好。
+
+为了做到这些，小音会先把歌拆成人声、鼓、贝斯等单独的分轨。所以平时在家学歌、重新编排、做采样，它也一样好用。
 
 它就在你自己的电脑上运行。音乐不会上传，也不用注册账号。
 
@@ -60,6 +71,9 @@ pause it and continue later. No splitter is perfect, so you may still hear a lit
 
 ## 它能做什么
 
+- 现场演出一整套歌，最多 50 首，每首都有自己的速度、调、循环和混音
+- 一段可以重复到你准备好为止，开始前有预备拍，可以用键盘、脚踏板或 MIDI 键盘控制
+- 和弦用大字显示，节拍声可以只送到乐手的耳机里
 - 把歌拆成人声、鼓、贝斯和伴奏，还能继续拆出底鼓、军鼓、镲片和嗵鼓，主唱与和声，吉他和钢琴
 - 变速不变调，变调不变速
 - 给段落起名字，重新排顺序，画出每条分轨的音量变化
@@ -67,9 +81,10 @@ pause it and continue later. No splitter is perfect, so you may still hear a lit
 - 找出鼓点和循环，存成音色包
 - 在同样的响度下，把自己的混音和喜欢的歌对比
 - 存成 WAV、MP3 等格式，或者直接拖进你的音乐软件
-- 现场演出一整套歌，有循环、预备拍，还能用脚踏板控制
 
 分离很吃电脑性能。没有独立显卡的笔记本，一首歌可能要等很久，不过可以先暂停，以后再继续。没有完美的分离，一件乐器里可能还会听到一点别的乐器。
+
+脚踏板和耳机输出目前只用模拟设备测试过，演出前请用自己的设备排练一遍。
 
 ---
 
