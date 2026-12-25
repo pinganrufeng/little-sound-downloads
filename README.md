@@ -16,7 +16,7 @@ It runs on your own computer. Your music is never uploaded and you don't need an
 
 ### [⬇ Download for Windows](../../releases/latest)
 
-![The stage view: the song playing now, its chords, and the set on the right](pictures/live.jpg)
+![Live mode: the stage, the song written out in words, the lyrics, and the set on the right](pictures/live.jpg)
 
 ## Install
 
