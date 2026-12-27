@@ -16,6 +16,8 @@ It runs on your own computer. Your music is never uploaded and you don't need an
 
 ### [⬇ Download for Windows](../../releases/latest)
 
+### [▶ See it in 80 seconds](https://github.com/pinganrufeng/little-sound-downloads/releases/download/tutorials/demo_no_band_tonight.mp4)
+
 ![Live mode: the stage, the song written out in words, the lyrics, and the set on the right](pictures/live.jpg)
 
 ## Install
@@ -89,6 +91,8 @@ Something is broken, or you have an idea? In the app, open **Settings** and pres
 它就在你自己的电脑上运行。音乐不会上传，也不用注册账号。
 
 ### [⬇ 下载 Windows 版](../../releases/latest)
+
+### [▶ 80 秒看懂小音](https://github.com/pinganrufeng/little-sound-downloads/releases/download/tutorials/demo_no_band_tonight.mp4)
 
 ## 安装
 
